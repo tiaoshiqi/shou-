@@ -160,7 +160,7 @@ py -m playwright install chromium
 ### 5.3 使用命令
 
 ```powershell
-cd D:\Backup\Documents\deepseek-harness\default-workspace\shou_lab_auto
+cd shou_lab_auto
 
 py shou_lab_auto.py login
 py shou_lab_auto.py discover --state .\.state\state.json

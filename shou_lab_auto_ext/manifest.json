@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "SHOU 实验室平台 · 自动学习",
+  "version": "1.0.0",
+  "description": "上海海洋大学实验室平台：自动读取安全视频列表并逐条提交阅读记录（仅操作本人已登录会话）。",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["*://lab.shou.edu.cn/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "SHOU 自动学习",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://lab.shou.edu.cn/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["*://lab.shou.edu.cn/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}

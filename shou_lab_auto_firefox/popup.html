@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>SHOU 自动刷课</title>
+</head>
+<body>
+  <header>SHOU 实验室平台 · 自动刷课</header>
+
+  <section class="card">
+    <h3>控制</h3>
+    <div class="btns">
+      <button id="startAll">开始 · 全部类别</button>
+      <button id="startCurrent">开始 · 仅当前分类</button>
+      <button id="stop" class="danger">停止</button>
+    </div>
+    <div class="btns">
+      <button id="openList">打开安全视频页</button>
+      <button id="resetState">重置状态</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>安全准入考试</h3>
+    <div class="btns">
+      <button id="examAnswer">自动答题（不交卷）</button>
+      <button id="examSubmit">自动答题并交卷</button>
+      <button id="examExport">导出题库 JSON</button>
+    </div>
+    <div id="examMsg"></div>
+  </section>
+
+  <section class="card">
+    <h3>状态</h3>
+    <div id="status">加载中…</div>
+    <div id="sub"></div>
+    <pre id="log"></pre>
+  </section>
+
+  <section class="card">
+    <h3>说明</h3>
+    <div class="tip">需先登录 lab.shou.edu.cn。安全视频页可自动完成阅读记录；考试页可用“安全准入考试”区自动答题、交卷或导出题库。</div>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
